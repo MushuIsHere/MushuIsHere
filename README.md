@@ -1,8 +1,8 @@
 <div align="center">
 
-# ¡Hola! 👋 Soy MushuIsHere
+# ¡Hola! Soy Yeira
 
-### [Tu profesión o área de interés] · [Tu país o ciudad]
+### [Ingeniería de Sistemas] · [Lima]
 
 </div>
 
@@ -11,8 +11,8 @@
 ### Sobre mí
 
 <!--- 🔭 Actualmente estoy trabajando en **[tu proyecto actual]**-->
-- 🌱 Estoy aprendiendo **[tecnologías o temas]**
-- 💬 Puedes preguntarme sobre **[temas que conoces]**
+- 🌱 Estoy aprendiendo **[bd]**
+- 💬 Puedes preguntarme sobre **[python, javascript]**
 - 📫 Contacto: **[yeiranchambir@gmail.com]**
 
 ### Conecta conmigo
