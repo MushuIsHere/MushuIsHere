@@ -1,17 +1,34 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**MushuIsHere/MushuIsHere** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# ¡Hola! 👋 Soy MushuIsHere
 
-Here are some ideas to get you started:
+### [Tu profesión o área de interés] · [Tu país o ciudad]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
 
+---
+
+### Sobre mí
+
+<!--- 🔭 Actualmente estoy trabajando en **[tu proyecto actual]**-->
+- 🌱 Estoy aprendiendo **[tecnologías o temas]**
+- 💬 Puedes preguntarme sobre **[temas que conoces]**
+- 📫 Contacto: **[yeiranchambir@gmail.com]**
+
+### Conecta conmigo
+
+[Instagram](https://www.instagram.com/mushu_von_doom?utm_source=qr&hvrq=MW8zOHIxOGVlNTR4) · [LinkedIn]() · [Portafolio]() · [Otros]()
+
+### Lenguajes y herramientas
+
+**[Python, JavaScript, React, Node.js]**
+
+---
+
+<div align="center">
+
+✨ Gracias por visitar mi perfil ✨
+
+🐿️
+
+</div>
