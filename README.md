@@ -17,7 +17,7 @@
 
 ### Conecta conmigo
 
-[Instagram](https://www.instagram.com/mushu_von_doom?utm_source=qr&hvrq=MW8zOHIxOGVlNTR4) · [LinkedIn]() · [Portafolio]() · [Otros]()
+[Instagram](https://www.instagram.com/mushu_von_doom?utm_source=qr&hvrq=MW8zOHIxOGVlNTR4)
 
 ### Lenguajes y herramientas
 
